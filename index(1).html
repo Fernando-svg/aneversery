@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>For Steph ❤️</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:Segoe UI;background:#0d1117;color:#eef;overflow-x:hidden}
+body:before,body:after{content:'';position:fixed;width:350px;height:350px;border-radius:50%;filter:blur(90px);opacity:.25;z-index:-2;animation:f 12s infinite alternate}
+body:before{background:#58a6ff;left:-80px;top:-80px}body:after{background:#ff79c6;right:-80px;bottom:-80px}
+@keyframes f{to{transform:translate(80px,60px) scale(1.2)}}
+#stars{position:fixed;inset:0;z-index:-3;background:
+radial-gradient(#fff 1px,transparent 1px);background-size:40px 40px;opacity:.15;animation:s 60s linear infinite}
+@keyframes s{to{background-position:0 1000px}}
+section{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px}
+.card{max-width:850px;background:rgba(255,255,255,.06);backdrop-filter:blur(18px);padding:40px;border-radius:24px;border:1px solid rgba(255,255,255,.12);box-shadow:0 0 30px rgba(88,166,255,.2)}
+h1,h2{text-align:center}p{line-height:1.8} .heart{font-size:70px;animation:b 1.2s infinite;text-align:center}@keyframes b{50%{transform:scale(1.15)}}
+.type{font-family:monospace;color:#7ee787;height:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px;margin-top:25px}
+.item{padding:18px;border-radius:16px;background:rgba(255,255,255,.05);transition:.3s}.item:hover{transform:translateY(-8px);box-shadow:0 0 20px #58a6ff}
+pre{background:#111827;padding:18px;border-radius:12px;overflow:auto;color:#7ee787}
+button{padding:14px 30px;border:none;border-radius:999px;background:#58a6ff;color:#fff;font-size:16px;cursor:pointer}
+.timeline{border-left:2px solid #58a6ff;padding-left:20px}.timeline div{margin:20px 0}
+</style></head><body><div id='stars'></div>
+<section><div class='card'><div class='type' id='t'></div><div class='heart'>❤️</div><h1>Happy One Month, Steph</h1><p>Not every great project is written in code. Some are built with trust, laughter, patience, and shared moments. Thank you for making this first month unforgettable.</p><p style='text-align:center'><button onclick='celebrate()'>Celebrate 🎉</button></p></div></section>
+<section><div class='card'><h2>Things I Appreciate About You</h2><div class='grid'>
+<div class='item'>🌸 Your kindness</div><div class='item'>🤖 Your love for robotics</div><div class='item'>🎌 Talking anime together</div><div class='item'>😊 Your smile</div><div class='item'>💙 Supporting me</div><div class='item'>✨ Simply being you</div></div></div></section>
+<section><div class='card'><h2>Relationship Timeline</h2><div class='timeline'><div>❤️ Relationship Started</div><div>😂 Shared laughs</div><div>🎬 Anime conversations</div><div>🌟 One Month Anniversary</div></div></div></section>
+<section><div class='card'><h2>Developer Mode</h2><pre>const Steph = {
+  amazing: true,
+  supportive: true,
+  favoritePerson: true
+};
+
+const future = "Loading more memories...";
+console.log("Happy One Month ❤️");</pre></div></section>
+<section><div class='card'><h2>Final Message</h2><p>Thank you for every conversation, every smile, and every memory we've created so far. I hope this is only Version 1.0 of a story that keeps growing.</p><h1>Love, Fernando ❤️</h1></div></section>
+<script>
+let txt="Initializing... Loading appreciation... Connected. Welcome Stephanie ❤️",i=0;(function w(){if(i<txt.length){t.textContent+=txt[i++];setTimeout(w,40)}})();
+function celebrate(){for(let i=0;i<150;i++){let e=document.createElement('div');e.textContent=['❤️','✨','🌸','⭐'][Math.floor(Math.random()*4)];e.style.cssText='position:fixed;left:'+Math.random()*100+'vw;top:-20px;font-size:'+(15+Math.random()*18)+'px;transition:transform 4s linear,opacity 4s';document.body.appendChild(e);requestAnimationFrame(()=>{e.style.transform='translateY('+(innerHeight+80)+'px)';e.style.opacity=0});setTimeout(()=>e.remove(),4000)}}
+</script></body></html>
